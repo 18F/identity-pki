@@ -17,6 +17,8 @@
     libyaml
     nginx
     nixfmt-rfc-style
+    postgresql_16
+    uv
   ];
 
   languages = {
